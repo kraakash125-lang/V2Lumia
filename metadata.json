@@ -1,0 +1,6 @@
+{
+  "name": "Lumia Start",
+  "description": "Nokia Lumia and Windows 10 Mobile inspired Android launcher with live Metro tiles, customizable sizes, pinned documents, folders, and smooth transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
